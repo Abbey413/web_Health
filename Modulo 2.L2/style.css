@@ -1,0 +1,16 @@
+body {
+    font-family: 'Times New Roman', Times, Times, Times; /* Familia de fuentes */
+    font-size: 20px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #000000; /* El color del fondo de la página web */
+    color: #ffd000; /* El color del texto*/ 
+}
+h1 {
+    animation: color-change 3s infinite;
+    font-size: 45px; /* El tamaño de la fuente de la cabecera */
+    font-family: 'Times New Roman', Times, serif, serif; /* La familia tipográfica utilizada en la cabecera */
+}
+@keyframes color-change {
+  0%   { color: #000000; }
+  50%  { color: rgb(255, 166, 0); }
+  100% { color: #ffee04; }
+}
