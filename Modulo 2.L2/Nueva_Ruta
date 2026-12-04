@@ -1,0 +1,25 @@
+from flask import Flask
+import random
+app = Flask(__name__)
+datos = ["La mayoría de las personas que sufren adicción tecnológica experimentan un fuerte estrés cuando se encuentran fuera del área de cobertura de la red o no pueden utilizar sus dispositivos",
+         "Según un estudio realizado en 2018, más del 50%_de las personas de entre 18 y 34 años se consideran dependientes de sus smartphones.",
+         "El estudio de la dependencia tecnológica es una de las áreas más relevantes de la investigación científica moderna",
+         "Las redes sociales tienen aspectos positivos y negativos, y debemos ser conscientes de ambos cuando utilicemos estas plataformas"
+
+]
+
+moneda = ["Cara", "Cruz"]
+@app.route("/")
+def hello_world(): 
+    return '<h1>Hello, World!</h1>' "<a href=/random>¡Ver un hecho al azar!</a>" "<a href=/moneda>¡Lanzar una moneda!</a>"
+
+@app.route("/random")
+def dato():
+    return f'<p>{random.choice(datos)}</p>'
+@app.route("/moneda")
+def monedas():
+    return f'<p>{random.choice(moneda)}</p>'
+
+
+
+app.run(debug=True)
